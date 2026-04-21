@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# Experiment outputs (reproducible from scripts)
+experiments/
+*.log
+
+# Local caches / envs
+.venv/
+.env
+.DS_Store
